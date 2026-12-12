@@ -13,7 +13,7 @@ COPY Cargo.toml Cargo.lock ./
 COPY src src
 RUN cargo build --release --locked
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache ca-certificates su-exec \
     && mkdir -p /data /downloads

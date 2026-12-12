@@ -334,7 +334,8 @@ impl ManagerState {
         };
         let claims = jsonwebtoken::decode::<crate::domain::Claims>(
             token,
-            &jsonwebtoken::DecodingKey::from_secret(crate::domain::jwt_secret()),
+            &jsonwebtoken::DecodingKey::from_secret(crate::domain::jwt_secret())
+                .map_err(|_| "Authentication required")?,
             &validation,
         )
         .map(|d| d.claims)
@@ -2937,7 +2938,7 @@ mod tests {
         jsonwebtoken::encode(
             &jsonwebtoken::Header::new(jsonwebtoken::Algorithm::HS256),
             &claims,
-            &jsonwebtoken::EncodingKey::from_secret(crate::domain::jwt_secret()),
+            &jsonwebtoken::EncodingKey::from_secret(crate::domain::jwt_secret()).unwrap(),
         )
         .unwrap()
     }

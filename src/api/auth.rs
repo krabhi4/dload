@@ -510,7 +510,7 @@ fn issue_token(user: &User) -> jsonwebtoken::errors::Result<String> {
     jsonwebtoken::encode(
         &jsonwebtoken::Header::new(jsonwebtoken::Algorithm::HS256),
         &claims,
-        &jsonwebtoken::EncodingKey::from_secret(jwt_secret()),
+        &jsonwebtoken::EncodingKey::from_secret(jwt_secret())?,
     )
 }
 

@@ -30,6 +30,9 @@
     "eslint@^10": {
       ".": "$eslint",
       "minimatch": "^11.0.12"
+    },
+    "multimatch": {
+      "minimatch": "^11.0.12"
     }
   },
   "engines": {

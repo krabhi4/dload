@@ -44,7 +44,7 @@ impl Repository {
 
     fn is_unique_constraint_error(e: &rusqlite::Error) -> bool {
         if let rusqlite::Error::SqliteFailure(err, _) = e {
-            return err.extended_code == 2067;
+            return err.extended_code.get() == 2067;
         }
         false
     }

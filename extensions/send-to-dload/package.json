@@ -22,17 +22,17 @@
   },
   "overrides": {
     "adm-zip": "^0.6.1",
-    "brace-expansion": "^5.1.4",
+    "brace-expansion": "^5.1.6",
     "css-what": "^8.1.0",
     "js-yaml": "^4.3.3",
     "shell-quote": "^1.12.0",
     "encoding-sniffer": "^1.0.2",
     "eslint@^10": {
       ".": "$eslint",
-      "minimatch": "^11.0.13"
+      "minimatch": "^11.0.15"
     },
     "multimatch": {
-      "minimatch": "^11.0.13"
+      "minimatch": "^11.0.15"
     }
   },
   "engines": {

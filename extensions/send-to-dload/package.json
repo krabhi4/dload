@@ -3,7 +3,7 @@
   "version": "0.2.1",
   "private": true,
   "description": "Forward downloads, magnets, and .torrent links to your self-hosted dload server.",
-  "license": "GPL-3.0-only",
+  "license": "AGPL-3.0-only",
   "type": "module",
   "scripts": {
     "dev:ff": "web-ext run --source-dir . --firefox nightly --browser-console",

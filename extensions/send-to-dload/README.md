@@ -241,4 +241,4 @@ extensions/send-to-dload/
 
 ## License
 
-GPL-3.0-only — same as the [dload server](https://github.com/krabhi4/dload).
+AGPL-3.0-only, the same as the [dload server](https://github.com/krabhi4/dload).

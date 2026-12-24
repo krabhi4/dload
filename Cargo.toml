@@ -2,7 +2,7 @@
 name = "dload"
 version = "1.0.0"
 edition = "2021"
-license = "GPL-3.0-only"
+license = "AGPL-3.0-only"
 description = "A self-hosted download manager"
 repository = "https://github.com/krabhi4/dload"
 

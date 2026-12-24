@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+- **License is now AGPL-3.0-only** (previously GPL-3.0-only) for the server and the browser extension. Anyone who lets people use a modified version over a network must now offer them its source code, in addition to the existing GPL duty to share source when distributing it. Versions already released keep their original license.
+
+### Fixed
+- The README named MIT as the license, although the project moved from MIT to GPL-3.0 in April 2026.
+
 ## [1.0.0] - 2026-10-29
 
 A redesign of the web UI and the browser extension's pages, a rewritten HTTP download engine, qBittorrent-style seeding for Sonarr/Radarr, and a round of torrent, queue and security fixes. Upgrading is an image swap: the database gains three columns automatically and no configuration changes are needed. Before upgrading, know that:

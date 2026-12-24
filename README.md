@@ -1,7 +1,7 @@
 # DLoad — Memory-Efficient Download Manager
 
 [![CI](https://github.com/krabhi4/dload/actions/workflows/ci.yml/badge.svg)](https://github.com/krabhi4/dload/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: AGPL-3.0-only](https://img.shields.io/badge/License-AGPL--3.0--only-blue.svg)](LICENSE)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 ![Language](https://img.shields.io/badge/language-Rust-orange?logo=rust)
@@ -180,4 +180,4 @@ See [CHANGELOG.md](CHANGELOG.md) for a history of notable changes.
 
 ## License
 
-MIT — see [LICENSE](LICENSE) for details.
+DLoad is licensed under the GNU Affero General Public License, version 3 only (AGPL-3.0-only). If you distribute DLoad or software built on its code, or let people use a modified version over a network, you must give those people the complete source code under the same license. See [LICENSE](LICENSE) for the full terms.

@@ -8,8 +8,8 @@ repository = "https://github.com/krabhi4/dload"
 
 [dependencies]
 axum = "0.8.9"
-axum-extra = { version = "0.12.6", features = ["multipart"] }
-tokio = { version = "1.54.2", features = ["full"] }
+axum-extra = { version = "0.12.7", features = ["multipart"] }
+tokio = { version = "1.55.0", features = ["full"] }
 reqwest = { version = "0.13.5", features = ["json", "stream"] }
 rusqlite = { version = "0.44.0", features = ["bundled"] }
 bcrypt = "0.19.3"
@@ -20,12 +20,12 @@ hex = "0.4.3"
 jsonwebtoken = { version = "12.0.0", features = ["rust_crypto"] }
 serde = { version = "1.0.230", features = ["derive"] }
 serde_json = "1.0.157"
-uuid = { version = "1.29.3", features = ["v4"] }
+uuid = { version = "1.30.0", features = ["v4"] }
 chrono = { version = "0.4.46", features = ["serde"] }
 tower-http = { version = "0.7.1", features = ["cors", "fs"] }
 tracing = "0.1.45"
 tracing-subscriber = "0.3.24"
-thiserror = "2.0.21"
+thiserror = "2.0.24"
 anyhow = "1.0.105"
 base64 = "0.23.1"
 content_disposition = "0.4"
@@ -35,12 +35,12 @@ regex = "1.13.2"
 futures = "0.3.34"
 tokio-util = "0.7.20"
 bytes = "1.12.2"
-zip = "9.9.0"
+zip = "9.10.1"
 mimalloc = "3.7.3"
 librqbit = { version = "9.1.0", default-features = false, features = ["rust-tls", "http-api-client"] }
 
 [dev-dependencies]
-tokio = { version = "1.54.2", features = ["full", "test-util"] }
+tokio = { version = "1.55.0", features = ["full", "test-util"] }
 tempfile = "3.27.0"
 
 [profile.release]

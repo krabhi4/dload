@@ -29,10 +29,10 @@
     "encoding-sniffer": "^1.0.2",
     "eslint@^10": {
       ".": "$eslint",
-      "minimatch": "^11.0.15"
+      "minimatch": "^11.0.22"
     },
     "multimatch": {
-      "minimatch": "^11.0.15"
+      "minimatch": "^11.0.22"
     }
   },
   "engines": {
